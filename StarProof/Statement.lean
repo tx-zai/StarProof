@@ -1,7 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Topology.Order.Compact
 
-/-! The target is phrased in powers: M is C^p. The center value c is free. -/
+/-! Power formulation of the star-graph inequality with arbitrary center value `c`
+and coefficient `M = C^p`. -/
 namespace StarProof
 noncomputable section
 open Set
@@ -28,7 +29,7 @@ def Exact (p : ℝ) (n : ℕ) : Prop :=
 def Cutoff (p : ℝ) (N : ℕ) : Prop :=
   ∀ n : ℕ, 4 ≤ n → (Exact p n ↔ n ≤ N)
 
-/-- The all-exponents target. A definition does not assert its truth. -/
+/-- Existence of an integer cutoff for each admissible real exponent. -/
 def AllExponents : Prop :=
   ∀ p : ℝ, 1 < p → p ≠ 2 → ∃ N : ℕ, 5 ≤ N ∧ Cutoff p N
 

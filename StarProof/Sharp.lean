@@ -1,7 +1,7 @@
 import StarProof.Threshold
 import StarProof.Statement
 
-/-! Free center, all inputs including constants, and strict failure above the cutoff. -/
+/-! The sharp cubic inequality for an arbitrary center value and all real leaf values. -/
 namespace StarProof.Cubic
 noncomputable section
 open Set
@@ -69,7 +69,7 @@ theorem exact_iff_formula {n : ℕ} (hn : 4 ≤ n) : Exact 3 n ↔ Formula n := 
   · rintro ⟨z,hz,hs⟩
     exact ⟨M,hB,hz.unique hg ▸ hs⟩
 
-/-- The exact integer classification for the original star inequality, p = 3. -/
+/-- The single-leaf formula for `p = 3` holds precisely for `4 ≤ n ≤ 19`. -/
 theorem star_three : Cutoff 3 19 :=
   fun n hn => (exact_iff_formula hn).trans (threshold_three n hn)
 
@@ -112,7 +112,7 @@ theorem candidate_peak {n : ℝ} (hn : 4 ≤ n) :
   rintro _ ⟨y,hy,rfl⟩
   exact hmax (Ioo_subset_Icc_self hy)
 
-/-- Both maxima exist. Beyond 19 the candidate has a strict gap. -/
+/-- Attainment of the cubic maxima and strict separation for `n ≥ 20`. -/
 theorem sharp_three (n : ℕ) (hn : 4 ≤ n) :
     ∃ M S, Best 3 n M ∧ IsGreatest (oneLeaf 3 n '' Ioo 0 1) S ∧
       (n ≤ 19 → S = M) ∧ (20 ≤ n → S < M) := by

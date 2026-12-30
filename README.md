@@ -41,7 +41,7 @@ C_{S_n,p}=\sup_{V_p(f)\gt 0}\frac{\lVert f-\bar f\rVert_{\ell^p(S_n)}}{V_p(f)}.
 \Lambda_k(n)=\max_{0 \lt x \lt 1}\frac{(v+x)^p+u^{p-1}(v+x^p)}{(v+(u+1)x)^p+vu^{p-1}(1-x)^p}.
 ```
 
-每个可行分支均在唯一的参数 $`x\in(0,1)`$ 处取得最大值。原猜想的两个公式分别对应上述两种重数配置下的 $`\Lambda_1(n)^{1/p}`$。
+每个可行分支的最优参数 $`x\in(0,1)`$ 唯一。原猜想的两个公式均可写为 $`\Lambda_1(n)^{1/p}`$。
 
 **定理 1（单叶公式的最优阈值）。** 对每个满足上述条件的指数 $`p`$，存在唯一整数 $`N(p)\ge 5`$，使得对所有整数 $`n\ge 4`$，
 
@@ -58,7 +58,7 @@ n \gt N(p) &\quad\Longrightarrow\quad C_{S_n,p}\gt\Lambda_1(n)^{1/p}.
 \Lambda_{j-1}(t)=\Lambda_j(t),\qquad t \gt 2j+1
 ```
 
-恰有一个实根 $`T_j(p)`$。序列 $`T_j(p)`$ 严格递增并趋于正无穷。对整数 $`n\ge 4`$，第 $`j`$ 个分支可行且达到全局最优值，当且仅当
+恰有一个实根 $`T_j(p)`$。序列 $`T_j(p)`$ 严格递增且趋于正无穷。对整数 $`n\ge 4`$，第 $`j`$ 个分支可行且最优的充要条件为
 
 ```math
 T_j(p)\le n\le T_{j+1}(p).
@@ -76,7 +76,7 @@ N(p)=\lfloor T_2(p)\rfloor .
 
 | 数学结论 | Lean 声明 | 源文件 |
 | --- | --- | --- |
-| 原猜想的范数表述及其逆命题 | `conjecture_3_1` | [Conjecture.lean](StarProof/Conjecture.lean) |
+| 单叶公式成立的充要条件（范数形式） | `conjecture_3_1` | [Conjecture.lean](StarProof/Conjecture.lean) |
 | 两类极值的可达性、最优阈值及阈值外的严格不等式 | `sharp_norm` | [Conjecture.lean](StarProof/Conjecture.lean) |
 | 极值函数的两值结构与有限分支归约 | `Optimal.two_values_all`、`reduced_all` | [AllGroups.lean](StarProof/AllGroups.lean) |
 | 分支最优参数与相邻交点的唯一性 | `unique_parameter`、`unique_crossing_all` | [Complete.lean](StarProof/Complete.lean) |

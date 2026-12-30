@@ -3,7 +3,7 @@ namespace StarProof.Cubic
 set_option maxHeartbeats 10000000
 set_option maxRecDepth 5000
 
-/-- A common comparison point works for all 56 competing branches. -/
+/-- The rational parameter `19/3` certifies all 56 branch comparisons for `n ≤ 19`. -/
 theorem small_cert {n k : ℕ} (hk : 2 ≤ k) (hkn : 2*k+1 < n) (hn : n ≤ 19) :
     Check n k 1 (19/3) := by
   have hk8 : k ≤ 8 := by omega

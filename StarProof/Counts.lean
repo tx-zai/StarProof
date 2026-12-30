@@ -4,7 +4,7 @@ namespace StarProof
 noncomputable section
 open Finset Real
 
-/-- Positive leaves are Z+1 and negative leaves are -b. -/
+/-- Multiplicity decomposition of the normalized leaf values into `Z + 1` and `-b`. -/
 structure Split {m : ℕ} (p : ℝ) (y : Leaves m) (u v : ℕ) (Z b : ℝ) : Prop where
   hu : 1 ≤ u
   hv : 1 ≤ v

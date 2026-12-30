@@ -3,8 +3,8 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Tactic.Ring
 
-/-! Interior maximizers for *all* admissible exponents and positive real weights.
-At x=0 the quotient equals 1. The endpoint derivatives point into the interval. -/
+/-! Interior maximizers of the branch quotient for positive real weights.
+The admissible weight inequality gives a positive derivative at zero, where the quotient equals one. -/
 namespace StarProof
 noncomputable section
 open Real Set Filter
@@ -80,7 +80,7 @@ theorem branch_inward_one (hp : 1 < p) (hu : 0 < u) (hv : 0 < v) :
   have h : 0 < p*((v+1)^(p-1)+u^(p-1))*(v+(u+1))^(p-1)*u*v := by positivity
   linarith only [h]
 
-/-- This argument avoids taking an asymptotic expansion at infinity. -/
+/-- The branch attains its maximum in the open interval, and the maximum exceeds one. -/
 theorem branch_peak (hp : 1 < p) (hu : 0 < u) (hv : 0 < v)
     (hw : u*v^(p-1) < v*u^(p-1)) :
     ∃ M, 1 < M ∧ IsGreatest (branch p u v '' Icc 0 1) M ∧

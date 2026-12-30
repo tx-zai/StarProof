@@ -132,9 +132,8 @@ lemma leaf_alt {l : ℝ} {y : Leaf m} (hy : Peak l y)
     positivity
   exact (sub_eq_zero.mp ((mul_eq_zero.mp he).resolve_right hp.ne')).symm
 
-/-- A cubic-specific shortcut: if two negative values were different,
-their joint objective at fixed sum would be constant up to the first zero.
-The new maximizer would have a forbidden zero coordinate. -/
+/-- Uniqueness of the negative leaf value in the cubic case. A fixed-sum variation
+between distinct negative values would produce a maximizer with a zero coordinate. -/
 theorem negative_unique {l : ℝ} {y : Leaf m} (hy : Peak l y) {i j : Fin m}
     (hi : y i < 0) (hj : y j < 0) : y i = y j := by
   by_contra hne

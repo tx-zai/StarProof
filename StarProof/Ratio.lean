@@ -1,7 +1,6 @@
 import StarProof.Uniqueness
 
-/-! A direct calculus substitute for the hyperbolic comparison, valid on both
-sides of 2 up to (but not including) 3. -/
+/-! Comparison of power increments by differentiation for `1 < p < 3` with `p ≠ 2`. -/
 namespace StarProof
 noncomputable section
 open Set Real

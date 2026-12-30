@@ -3,7 +3,7 @@ namespace StarProof.Cubic
 set_option maxHeartbeats 8000000
 set_option maxRecDepth 12000
 
-/-- n=20+t². All coefficients of the three expanded polynomials are positive. -/
+/-- Positivity of the three certificate polynomials after the substitution `n = 20 + t²`. -/
 theorem large_cert {t : ℝ} (ht : 0 ≤ t) :
     Check (20+t^2) 1 2 (t+5) := by
   unfold Check

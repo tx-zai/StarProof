@@ -5,16 +5,15 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Positivity
 
-/-! The signed denominator comparison of §8. The analytic estimates are explicit
-inputs. For the last logarithmic bound we use two tangent lines instead of
-differentiating an auxiliary max. -/
+/-! Comparison of two negative branch derivatives via a uniform bound on the denominator
+ratio and two tangent estimates for the logarithm. -/
 namespace StarProof
 open Real
 
 theorem small_coefficient (q : ℝ) : q * (1-q) ≤ 7/40 * (1+q) := by
   nlinarith [sq_nonneg (80*q-33)]
 
-/-- Quantitative bound used on the entire possible denominator ratio interval. -/
+/-- A logarithmic upper bound for `v - 1` on `[1, 9/2]`. -/
 theorem log_bound {v : ℝ} (hv : 1 ≤ v) (hmax : v ≤ 9/2) :
     v - 1 ≤ 27/8 * log v := by
   have hv0 : 0 < v := by linarith
@@ -34,8 +33,7 @@ theorem log_bound {v : ℝ} (hv : 1 ≤ v) (hmax : v ≤ 9/2) :
     apply le_of_mul_le_mul_right _ hv0
     nlinarith [mul_nonneg (show 0 ≤ v-3 by linarith) (show 0 ≤ 9/2-v by linarith)]
 
-/-- §8.2. The two elementary denominator estimates have no dependence on j
-other than the split j = 2 versus j ≥ 3. -/
+/-- A uniform bound on the denominator ratio for `j = 2` and `j ≥ 3`. -/
 theorem ratio_bound {r p j m v : ℝ} (hr : 1 ≤ r) (hp : p ≤ 2)
     (hj : j = 2 ∨ 3 ≤ j) (hm : 2*j ≤ m)
     (hrj : r ≤ (j+1)/(j-1))
@@ -60,8 +58,7 @@ theorem ratio_bound {r p j m v : ℝ} (hr : 1 ≤ r) (hp : p ≤ 2)
   · apply (div_le_iff₀ (by linarith : 0 < m-j)).mpr
     linarith
 
-/-- Both derivatives are negative. Multiplying a negative intercept by an
-increasing denominator is precisely where a sign error would be possible. -/
+/-- Strict ordering of the derivative ratios when both numerators are negative. -/
 theorem negative_slope {p q b r m L₁ L₂ B₁ B₂ D₁ D₂ : ℝ}
     (hq : 0 < q) (hq1 : q < 1) (hp : p = 1 + q) (hb : 0 < b)
     (hm : 4 ≤ m) (hr : 1 < r) (hL : 0 < L₂) (hL' : L₂ < L₁)

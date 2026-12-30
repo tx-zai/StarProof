@@ -36,8 +36,8 @@ lemma along_ray' (hu : 0 < u) (hv : 0 < v) (hm : 0 < m)
   apply lt_of_mul_lt_mul_left _ (mul_pos hv hm).le
   linarith only [he,h']
 
-/-- A competitor to the right, of at least the same height, rules out a
-nonpositive first profile slope. Exchange the two sides to use the left ray. -/
+/-- A competing ray to the right with at least the same objective value forces a
+strictly positive first profile derivative. -/
 theorem ray_sign (hd : Side p l m d) (he : Side p l m e)
     (hu : 0 < u) (hv : 0 < v)
     (hx : origin m d < x) (hy : origin m e < y)

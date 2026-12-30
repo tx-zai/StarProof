@@ -1,7 +1,7 @@
 import StarProof.UniqueBranch
 
-/-! A one-dimensional envelope theorem. Only continuity of the maximizing
-argument and continuity of the partial derivative near the optimizer are used. -/
+/-! One-dimensional envelope theorem under continuity of the maximizer and local continuity
+of the partial derivative with respect to the parameter. -/
 namespace StarProof
 open Filter Set
 open scoped Topology

@@ -4,8 +4,7 @@ namespace StarProof
 noncomputable section
 open Set
 
-/-- Enough graph input to use the crossing theorem. Each condition concerns a
-fixed graph and contains no assertion about cutoffs or ordering in n. -/
+/-- Reduction of the inequality for each fixed graph to a finite family of branch bounds. -/
 structure Reduced (p : ℝ) (L : Family) : Prop where
   one : ∀ n : ℕ, 4 ≤ n → IsGreatest (oneLeaf p n '' Ioo 0 1) (L 1 n)
   bound : ∀ n : ℕ, 4 ≤ n → ∀ M, Valid p n M ↔ ∀ k, Feasible n k → L k n ≤ M
@@ -26,7 +25,7 @@ theorem Reduced.exact_iff (r : Reduced p L) {n : ℕ} (hn : 4 ≤ n) :
     intro z hz
     exact (r.bound n hn z).mp hz 1 hf
 
-/-- Conditional form of the paper's Theorems 1 and 2. -/
+/-- Ordered transition parameters and the integer cutoff under the reduction and shape hypotheses. -/
 theorem general_threshold (r : Reduced p L) (s : Shape L) :
     ∃ T : ℕ → ℝ, Thresholds L T ∧
       (∀ j, 1 ≤ j → T j < T (j+1)) ∧

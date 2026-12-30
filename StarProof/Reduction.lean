@@ -34,8 +34,8 @@ lemma minority {u k a b : ℝ} (hu : 0 < u) (hk : 0 < k) (ha : 1 < a)
       (show 0 < k*(b+1) by positivity)]
   linarith only [hv, big, ha, hu, hk, congrArg (fun z => 3*a*z) hmean]
 
-/-- Every nonzero extremizer of value greater than one has a strict minority
-of negative leaves. No reduction theorem about finite graphs is imported. -/
+/-- Reduction of the normalized cubic extremal problem to configurations with
+strictly fewer negative than positive leaves. -/
 theorem reduction {y : Leaf m} (hm : mean y = 1) (hg : 1 < score y)
     (h : ∀ w : Leaf m, score w ≤ score y) :
     ∃ k : ℕ, 1 ≤ k ∧ 2*k < m ∧ ∃ b : ℝ, 0 < b ∧ score y = R (m+1) k b := by

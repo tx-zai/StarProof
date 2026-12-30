@@ -71,7 +71,7 @@ theorem Split.feasible (h : Split p y u v Z b) (hy : Optimal p y) (hm : 3 ≤ m)
     refine ⟨v,hf,(envelope_peak hp hp' hf).2.2 ⟨x,hx,?_⟩⟩
     simpa only [value,U,V,if_neg (not_lt.mpr ht.le),show (m:ℝ)+1-1-v=u by linarith] using he
 
-/-- Upper and lower bounds match for the full finite list of candidate groups. -/
+/-- Equality of the graph optimum and the largest feasible branch value under the two-value reduction. -/
 theorem reduced_of_split (hp : 1 < p) (hp' : p ≠ 2)
     (hs : ∀ m : ℕ, 3 ≤ m → ∀ y : Leaves m, Optimal p y → ∃ u v Z b, Split p y u v Z b) :
     Reduced p (Λ p) := by

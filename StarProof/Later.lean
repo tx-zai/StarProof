@@ -30,7 +30,7 @@ theorem seed_shift (hp : 1 < p) (_hc : 0 < c) (h : c^(p-1) < c) :
   rw [slope_def_field,sub_zero,div_lt_iff₀ h0,zero_mul,sub_neg] at ht'
   exact ⟨t,⟨h0,h1⟩,by simpa only [f,add_zero,sub_zero,one_rpow,mul_one] using ht'⟩
 
-/-- A strictly improving two-mass seed independent of the size of the star. -/
+/-- A two-value configuration with a uniform strict improvement over one, independent of graph size. -/
 lemma seed_gain (hp : 1 < p) (hp' : p ≠ 2) :
     ∃ c z w l : ℝ, 0 < c ∧ 0 < z ∧ 1 < w ∧ 1 < l ∧ z=c*w ∧
       0 < sideF p l 1 z+c*sideF p l (-1) w := by

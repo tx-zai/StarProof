@@ -28,7 +28,7 @@ theorem V_inc (ht : 2 < p) (h : i < j) (n : ℝ) : V p i n < V p j n := by
 theorem V_dec (ht : p < 2) (h : i < j) (n : ℝ) : V p j n < V p i n := by
   simp [V,ht,h]
 
-/-- A possibly closed right endpoint is allowed if its height exceeds one. -/
+/-- Strict quasiconcavity in the branch index, including the equal-multiplicity boundary. -/
 theorem peak_endpoint (hp : 1 < p) (hp' : p ≠ 2) (hi : 1 ≤ i)
     (hij : i < j) (hjk : j < k) (hn : start k ≤ n) :
     min (Λ p i n) (Λ p k n) < Λ p j n := by

@@ -53,8 +53,7 @@ theorem second_nonpos {f g : ℝ → ℝ} {d : ℝ} (hmax : ∀ t, f t ≤ f 0)
   exact not_lt.mpr (div_nonpos_of_nonpos_of_nonneg (sub_nonpos.mpr (hmax u))
     (sub_nonneg.mpr hu0.le)) hg
 
-/-- The full second variation, including directions with more than two
-nonzero coordinates. -/
+/-- Second variation of the constrained objective along arbitrary zero-sum directions. -/
 theorem Optimal.second (hy : Optimal p y) (hp : 1 < p) (hp' : p ≠ 2)
     (w : Leaves m) (hw : ∑ i, w i = 0) :
     0 ≤ ∑ i, delta p (ratio p y) (y i) * (w i)^2 := by

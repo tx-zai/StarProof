@@ -39,7 +39,7 @@ theorem Split.gain (h : Split p y u u Z b) (hy : Optimal p y)
     mul_pos (mul_pos hu (sub_pos.mpr hy.gt)) (Real.rpow_pos_of_pos hb _)
   linarith only [he,h1,h2]
 
-/-- No logarithm is required. The tangent at Z evaluated at 1 suffices. -/
+/-- Exclusion of equal multiplicities for `1 < p < 2` by the tangent inequality at `Z`. -/
 theorem Split.not_equal (h : Split p y u u Z b) (hy : Optimal p y)
     (hm : 3 ≤ m) (hp : 1 < p) (hp2 : p < 2) : False := by
   have hu : 2 ≤ u := by have := h.count; omega

@@ -1,6 +1,6 @@
 import StarProof.Ray
 
-/-! The change of variables x=1/W at real weights. -/
+/-! The substitution `x = 1/W` for positive real multiplicities. -/
 namespace StarProof
 noncomputable section
 open Real Set

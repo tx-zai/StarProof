@@ -5,8 +5,7 @@ noncomputable section
 open Set Real
 variable {p : ℝ} {m : ℕ} {y : Leaves m}
 
-/-- For p>2 there is only one positive value. For p<2 there is only one
-negative value. The opposite side is not covered by this argument. -/
+/-- Uniqueness of the positive leaf value for `p > 2` and of the negative leaf value for `1 < p < 2`. -/
 theorem Optimal.easy_unique (hy : Optimal p y) (hp : 1 < p) {i j : Fin m}
     (hs : (2 < p ∧ 1 < y i ∧ 1 < y j) ∨ (p < 2 ∧ y i < 0 ∧ y j < 0)) :
     y i = y j := by

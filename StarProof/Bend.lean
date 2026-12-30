@@ -3,7 +3,7 @@ namespace StarProof
 noncomputable section
 open Real Set
 
-/-- At x=1/W, the derivative with respect to W divided by pvW^(p-1). -/
+/-- Affine factor in the normalized stationarity equation after the substitution `x = 1/W`. -/
 def linA (r a x : ℝ) := a+r*x
 def bend (q l r a x : ℝ) :=
   1+(linA r a x)^q-l*(linA (r+1) a x)^q-l*(1-x)^q

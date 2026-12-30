@@ -1,7 +1,7 @@
 import StarProof.AllGroups
 
-/-! Separated variables. The positive profile uses d=1, the negative
-profile uses d=-1. Here t denotes Z or W, respectively. -/
+/-! Separation of the two leaf values into scalar profiles.
+The pairs `(d, t) = (1, Z)` and `(-1, W)` correspond to positive and negative leaves. -/
 namespace StarProof
 noncomputable section
 open Real Set

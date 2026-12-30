@@ -4,7 +4,7 @@ noncomputable section
 open Set Real
 variable {p l d x y : ℝ}
 
-/-- The side whose weight increases when n increases. -/
+/-- The group whose multiplicity increases with the vertex parameter at fixed branch index. -/
 structure Active (p l d : ℝ) : Prop where
   hp : 1 < p
   hl : 1 < l

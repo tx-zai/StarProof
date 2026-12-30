@@ -4,7 +4,7 @@ import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Topology.Order.Compact
 import Mathlib.Tactic.Linarith
 
-/-! A real-variable crossing theorem. Derivatives away from the zero set are unnecessary. -/
+/-! Uniqueness of a crossing under a positive derivative condition restricted to the zero set. -/
 open Set Filter
 open scoped Topology
 namespace StarProof
@@ -30,8 +30,7 @@ private theorem left_neg {f : ℝ → ℝ} {x d : ℝ} (h : HasDerivAt f d x)
   · exact False.elim (not_le.mpr (sub_neg.mpr (show y < x from hyx)) h.2.le)
   · exact h.1
 
-/-- Once strictly positive, a continuous function all of whose zeros have positive
-derivative cannot return to zero. We use the first zero in a compact interval. -/
+/-- Positivity persists to the right if the derivative at every zero is positive. -/
 theorem stays_pos {f : ℝ → ℝ} {a x y : ℝ} (hc : ContinuousOn f (Ici a))
     (hr : RisesAtZeros f a) (hax : a < x) (hxy : x ≤ y) (hx : 0 < f x) :
     0 < f y := by

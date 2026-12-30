@@ -25,7 +25,7 @@ theorem Optimal.two_values_all (hy : Optimal p y) (hp : 1 < p) (hp' : p ≠ 2) :
 theorem Optimal.split_all (hy : Optimal p y) (hp : 1 < p) (hp' : p ≠ 2) :
     ∃ u v Z b, Split p y u v Z b := split_of_two p (hy.two_values_all hp hp')
 
-/-- The full graph reduction, including both sides of 2, with no graph input assumed. -/
+/-- Reduction of the sharp constant to the maximum over feasible branches for `1 < p`, `p ≠ 2`. -/
 theorem reduced_all (hp : 1 < p) (hp' : p ≠ 2) : Reduced p (Λ p) :=
   reduced_of_split hp hp' (fun _ _ _ hy => hy.split_all hp hp')
 

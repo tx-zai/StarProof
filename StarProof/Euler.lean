@@ -1,8 +1,7 @@
 import StarProof.Compact
 import StarProof.Stationary
 
-/-! The Euler equations for all exponents. Only the finite coordinate shift and
-sum identities are reused from the cubic file. -/
+/-! Euler equations for normalized extremizers of the star-graph quotient. -/
 namespace StarProof
 noncomputable section
 open Finset Set

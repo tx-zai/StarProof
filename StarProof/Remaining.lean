@@ -1,8 +1,8 @@
 import StarProof.Group
 import StarProof.Sharp
 
-/-! The original proof obligations. Complete.lean supplies all five proofs
-and derives the unconditional theorem by two routes. -/
+/-! Sufficient conditions for the threshold theorem. Their joint proof is
+`StarProof.remaining_proved` in `Complete.lean`. -/
 namespace StarProof
 open Set
 
@@ -13,7 +13,7 @@ theorem small_star_le_three {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) (ht : p ≤ 3
     exact (Cubic.star_three n hn).mpr (by omega)
   exact small_star hp hp' h hn hn'
 
-/-- The five obligations from the first version, retained for auditability. -/
+/-- Two-value reduction above the cubic exponent and four conditions on the branch family. -/
 structure Remaining (p : ℝ) : Prop where
   splitAbove : 3 < p → ∀ m : ℕ, 3 ≤ m → ∀ y : Leaves m, Optimal p y →
     ∃ u v Z b, Split p y u v Z b
@@ -23,7 +23,7 @@ structure Remaining (p : ℝ) : Prop where
   later : ∀ j, 2 ≤ j → ∃ x, start j < x ∧ 0 < gap (Λ p) j x
   rises : ∀ j, 2 ≤ j → RisesAtZeros (gap (Λ p) j) (start j)
 
-/-- The earlier conditional implication. Its premise is discharged in Complete.lean. -/
+/-- Reduction of the general threshold theorem to the cubic case and `Remaining`. -/
 theorem conditional_all
     (h : ∀ p : ℝ, 1 < p → p ≠ 2 → p ≠ 3 → Remaining p) : AllExponents := by
   intro p hp hp'

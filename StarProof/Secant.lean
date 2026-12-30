@@ -1,7 +1,7 @@
 import StarProof.Ratio
 
-/-! Comparison of the two negative roots without hyperbolic functions.
-For q>1, g(r) = (r^q-r)/(r^q-1) increases, but g(r)/(r+1) decreases. -/
+/-! Comparison of distinct negative stationary roots for `q > 1`.
+On `r > 1`, the function `g(r) = (r^q-r)/(r^q-1)` increases and `g(r)/(r+1)` decreases. -/
 namespace StarProof
 noncomputable section
 open Real Set

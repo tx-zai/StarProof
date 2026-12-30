@@ -1,7 +1,7 @@
 import StarProof.Complete
 
-/-! The norm and supremum formulation of Xiang–Zhao, arXiv:2611.31854v1,
-pages 3 and 38. Each undirected edge occurs in both orders. -/
+/-! Norm and supremum formulations of the star-graph inequality in Xiang–Zhao,
+arXiv:2611.31854v1, pp. 3 and 38. The variation counts both orientations of each edge. -/
 namespace StarProof
 noncomputable section
 open Set Real Finset
@@ -65,8 +65,8 @@ theorem candidate_norm_max (hp : 1 < p) (hn : 4 ≤ n)
   rintro _ ⟨x,hx,rfl⟩
   exact rpow_le_rpow (candidate_pos hp hn hx).le (h.2 ⟨x,hx,rfl⟩) (by positivity)
 
-/-- The first crossing uniquely determines the largest integer range. For every
-n in scope both the graph supremum and the open-interval maximum are attained. -/
+/-- The first branch intersection determines the exact integer cutoff. The graph quotient
+and the single-leaf quotient both attain their suprema for every `n ≥ 4`. -/
 theorem sharp_norm (hp : 1 < p) (hp' : p ≠ 2) :
     ∃! t : ℝ, 5 < t ∧ Λ p 1 t = Λ p 2 t ∧
       ∀ n : ℕ, 4 ≤ n → IsGreatest (starRatios p n) (starConstant p n) ∧
@@ -93,7 +93,7 @@ theorem sharp_norm (hp : 1 < p) (hp' : p ≠ 2) :
     have huniq := unique_crossing_all hp hp' (show 2 ≤ 2 by decide)
     exact huniq.unique ⟨by norm_num [start]; exact ht,het⟩ ⟨(h.cross 2 le_rfl).inside,hz⟩
 
-/-- Conjecture 3.1 in its original norm form, strengthened to an iff. -/
+/-- Xiang–Zhao Conjecture 3.1 with a necessary and sufficient condition for equality. -/
 theorem conjecture_3_1 (p : ℝ) (hp : 1 < p) (hp' : p ≠ 2) :
     ∃ N : ℕ, 5 ≤ N ∧ ∀ n : ℕ, 4 ≤ n →
       (IsGreatest (candidateNorm p n '' Ioo 0 1) (starConstant p n) ↔ n ≤ N) := by

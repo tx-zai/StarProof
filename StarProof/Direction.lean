@@ -27,8 +27,7 @@ lemma tangent {q z t : ℝ} (hq : 0 < q) (hq1 : q < 1) (hz : 0 < z) (ht : 0 < t)
 
 variable {p Z b : ℝ} {m u v : ℕ} {y : Leaves m}
 
-/-- For small exponents the tangent inequality at Z and at 1 replaces the
-argument about the concavity of finite differences in the manuscript. -/
+/-- The tangent inequalities at `Z` and at one imply `u ≤ v` for `1 < p < 2`. -/
 theorem Split.direction_low (h : Split p y u v Z b) (hy : Optimal p y)
     (hp : 1 < p) (hp2 : p < 2) : u ≤ v := by
   by_contra! hlt

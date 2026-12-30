@@ -1,7 +1,7 @@
 import Lean.Replay
 
-/-! Recheck the project's compiled declarations against only external imports.
-Usage after building StarProof: lake env lean --run Replay.lean -/
+/-! Kernel replay of the compiled project declarations in an environment initialized with
+external dependencies. After building `StarProof`, run `lake env lean --run Replay.lean`. -/
 open Lean
 
 def main : IO Unit := do

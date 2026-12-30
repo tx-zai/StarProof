@@ -2,8 +2,8 @@ import StarProof.Cubic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.NormedSpace.RCLike
 
-/-! The actual finite star, without a two-level hypothesis. The center is
-translated to zero. score is the cube of the norm ratio. -/
+/-! The cubic quotient on a finite star with center translated to zero.
+The function `score` is the cube of the norm ratio. -/
 namespace StarProof.Cubic
 noncomputable section
 open Finset Set

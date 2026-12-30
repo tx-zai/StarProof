@@ -1,7 +1,7 @@
 import StarProof.Envelope
 import Mathlib.Tactic.FieldSimp
 
-/-! Realize every feasible branch as actual vertex values for all real p>1. -/
+/-! Realization of each feasible branch by vertex values on the original star graph. -/
 namespace StarProof
 noncomputable section
 open Set Finset

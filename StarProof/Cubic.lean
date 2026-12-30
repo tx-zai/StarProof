@@ -8,9 +8,9 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.IntervalCases
 
-/-! Cubic comparison, independent of the continuous-multiplicity arguments.
-Here n is the number of vertices, k the number of negative leaves. The mean
-is 1. Numerator and denominator are both multiplied by (n-1-k)^2. -/
+/-! Polynomial comparison for the cubic exponent. For a star with `n` vertices and `k`
+negative leaves, normalization fixes the mean at one. Both terms of the quotient
+are scaled by the square of the positive multiplicity `n - 1 - k`. -/
 namespace StarProof.Cubic
 noncomputable section
 open Set
@@ -26,7 +26,7 @@ def R (n k b : ℝ) := num n k b / den n k b
 theorem den_pos {n k b : ℝ} (hn : 0 < n) (hk : 0 < k) (hb : 0 ≤ b) :
     0 < den n k b := by unfold den; positivity
 
-/-- Bridge to the original quotient with u positive leaves a, k negative leaves -b. -/
+/-- Expression for the normalized quotient with `n - 1 - k` leaves of value `a` and `k` of value `-b`. -/
 theorem quotient {n k a b : ℝ} (hu : 0 < n-1-k) (h : (n-1-k)*a=n+k*b) :
     (1+(n-1-k)*(a-1)^3+k*(1+b)^3)/((n-1-k)*a^3+k*b^3) = R n k b := by
   have h' : k+1+k*b = (n-1-k)*(a-1) := by linarith
@@ -38,8 +38,8 @@ theorem quotient {n k a b : ℝ} (hu : 0 < n-1-k) (h : (n-1-k)*a=n+k*b) :
 def disc (A B C D : ℝ) :=
   27*A^2*D^2 + 4*A*C^3+4*B^3*D-B^2*C^2-18*A*B*C*D
 
-/-- A positive leading coefficient and constant, and negative usual discriminant,
-exclude any nonnegative root. -/
+/-- A cubic with positive leading and constant coefficients and negative discriminant
+is positive on the nonnegative half-line. The function `disc` denotes the negated discriminant. -/
 theorem strictCubic {A B C D : ℝ} (ha : 0 < A) (hd : 0 < D)
     (hdisc : 0 < disc A B C D) {x : ℝ} (hx : 0 ≤ x) :
     0 < A*x^3+B*x^2+C*x+D := by
@@ -63,7 +63,7 @@ theorem strictCubic {A B C D : ℝ} (ha : 0 < A) (hd : 0 < D)
   have hh : 0 ≤ (B+A*t)^2 - 4*A*T := by nlinarith [sq_nonneg (B+A*t)]
   exact (not_le.mpr hdisc) (hid ▸ mul_nonpos_of_nonpos_of_nonneg (neg_nonpos.mpr hh) (sq_nonneg _))
 
-/-- Coefficients of den(n,k,b)*P - num(n,k,b)*Q in b. -/
+/-- Coefficients of the polynomial `den n k b * P - num n k b * Q` in `b`. -/
 def A (n k P Q : ℝ) := (k^3 + k*(n-1-k)^2)*(P-Q)
 def B (n k P Q : ℝ) := 3*n*k^2*P-(3*(k+1)*k^2+3*k*(n-1-k)^2)*Q
 def C (n k P Q : ℝ) := 3*n^2*k*P-(3*(k+1)^2*k+3*k*(n-1-k)^2)*Q

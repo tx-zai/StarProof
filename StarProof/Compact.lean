@@ -71,7 +71,7 @@ theorem optimal_best {y : Leaves (n-1)} (hp : 1 < p) (hy : Optimal p y) :
     simp [h,average] at ha
   exact (div_le_iff₀ (input_pos p hn)).mpr ((valid_iff p n z).mp hz y)
 
-/-- Compactness, strict improvement and normalization, for both exponent ranges. -/
+/-- Existence of a normalized extremizer by compactness of the finite-dimensional unit sphere. -/
 theorem optimal_exists (hp : 1 < p) (hp' : p ≠ 2) (hn : 4 ≤ n) :
     ∃ y : Leaves (n-1), Optimal p y := by
   have hp0 : 0 ≤ p := by linarith

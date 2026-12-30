@@ -3,7 +3,7 @@ import StarProof.Crossing
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.NormNum
 
-/-! Logical reduction for general exponents. The analytic hypotheses are explicit. -/
+/-! Optimality intervals for a family of branches with ordered pairwise crossings. -/
 namespace StarProof
 noncomputable section
 open Set
@@ -16,7 +16,7 @@ def Feasible (n : ℝ) (k : ℕ) : Prop := 1 ≤ k ∧ start k < n
 def Wins (L : Family) (n : ℝ) (k : ℕ) : Prop :=
   Feasible n k ∧ ∀ i, Feasible n i → L i n ≤ L k n
 
-/-- Hypotheses correspond to §§5–10. No assertion that the graph satisfies them. -/
+/-- Strict quasiconcavity in the branch index and sufficient conditions for adjacent crossings. -/
 structure Shape (L : Family) : Prop where
   peak : ∀ (n : ℝ) (i j k : ℕ), 1 ≤ i → i < j → j < k → start k < n →
     min (L i n) (L k n) < L j n
@@ -92,7 +92,7 @@ theorem Thresholds.next (h : Thresholds L T) {j : ℕ} (hj : 1 ≤ j)
     · rw [h1,e.zero]
     · exact (e.before n hn.le h1).le
 
-/-- Includes ties, real vertex parameters, and branches not yet feasible. -/
+/-- Optimality on a closed interval of real vertex parameters, including ties at its endpoints. -/
 theorem Thresholds.wins (h : Thresholds L T) (s : Shape L)
     {n : ℝ} (hn : 4 ≤ n) {j : ℕ} (hj : 1 ≤ j) :
     Wins L n j ↔ T j ≤ n ∧ n ≤ T (j+1) := by

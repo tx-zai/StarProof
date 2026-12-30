@@ -2,7 +2,7 @@ import StarProof.Reduction
 import StarProof.Small
 import StarProof.Large
 
-/-! Exact, unconditional p=3 threshold on all real-valued stars. -/
+/-! Exact vertex threshold for the cubic star-graph inequality. -/
 namespace StarProof.Cubic
 noncomputable section
 open Set
@@ -17,7 +17,7 @@ lemma trial {n : ℝ} (hn : 4 ≤ n) : 1 < R n 1 (2*n) := by
   ring_nf
   positivity
 
-/-- No assumption on the shape or multiplicity of the input leaves. -/
+/-- Existence of an extremizer with a strict minority of negative leaves. -/
 theorem extremizer {m : ℕ} (hm : 3 ≤ m) :
     ∃ k : ℕ, 1 ≤ k ∧ 2*k < m ∧ ∃ b : ℝ, 0 < b ∧
       IsGreatest (Set.range (@score m)) (R (m+1) k b) := by
@@ -31,7 +31,7 @@ theorem extremizer {m : ℕ} (hm : 3 ≤ m) :
   rw [← he]
   exact hmax w
 
-/-- m counts only the leaves. This is the sharpness of one exceptional leaf. -/
+/-- Attainment of the cubic optimum by a configuration with one negative leaf among `m` leaves. -/
 def Single (m : ℕ) : Prop :=
   ∃ b : ℝ, 0 < b ∧ IsGreatest (Set.range (@score m)) (R (m+1) 1 b)
 
@@ -58,7 +58,7 @@ theorem single_iff {m : ℕ} (hm : 3 ≤ m) : Single m ↔ m+1 ≤ 19 := by
     rw [Nat.cast_one] at hy
     exact False.elim (not_le.mpr ht (hmax.2 ⟨y,hy⟩))
 
-/-- The p-th power of the exact candidate in Xiang–Zhao 3.1, p=3. -/
+/-- Cube of the single-leaf candidate in Xiang–Zhao Conjecture 3.1 at `p = 3`. -/
 def candidate (n x : ℝ) :=
   ((1+x)^3+(n-2)^2*(1+x^3))/((1+(n-1)*x)^3+(n-2)^2*(1-x)^3)
 
@@ -68,8 +68,7 @@ theorem change_variable {x : ℝ} (hx : 0 < x) (n : ℝ) :
   rw [← mul_div_mul_left _ _ (pow_ne_zero 3 hx.ne')]
   congr 1 <;> field_simp <;> ring
 
-/-- Exactly the claimed maximum of the single-leaf candidate, not just existence
-of a lower bound. Both maxima are attained. -/
+/-- Equality and attainment of the graph and single-leaf maxima. -/
 def Formula (n : ℕ) : Prop :=
   ∃ M : ℝ, IsGreatest (Set.range (@score (n-1))) M ∧
     IsGreatest (candidate n '' Ioo 0 1) M

@@ -65,7 +65,7 @@ theorem TopPair.not_two (h : TopPair p l m u v z w) (g : TopPair p l m u v Z W)
     ((div_lt_one hw).mpr h.hw) (g.bend_zero g.stationary) (hm.bend_zero hc')
     (h.bend_zero h.stationary)
 
-/-- Uniqueness holds even when the weights are not integral. -/
+/-- Uniqueness of the maximizing pair for positive real multiplicities. -/
 theorem TopPair.unique (h : TopPair p l m u v z w) (g : TopPair p l m u v Z W)
     (hp' : p ≠ 2) : z = Z ∧ w = W := by
   have he := le_antisymm (le_of_not_gt (g.not_two h hp')) (le_of_not_gt (h.not_two g hp'))

@@ -1,13 +1,13 @@
 import StarProof.Slope
 import StarProof.Remaining
 
-/-! Unconditional all-exponent threshold theorem for real-valued stars. -/
+/-! Sharp thresholds for the Poincaré–Wirtinger inequality on finite star graphs. -/
 namespace StarProof
 open Set Filter
 
 variable {p : ℝ} {n j : ℕ}
 
-/-- Discharge every obligation in the first proof, even at p=3. -/
+/-- The two-value reduction and the four branch comparison properties hold for every admissible exponent. -/
 theorem remaining_proved (hp : 1 < p) (hp' : p ≠ 2) : Remaining p :=
   ⟨fun _ _ _ _ hy => hy.split_all hp hp', peak_all hp hp', initial_all hp hp',
     later_all hp hp', rises_all hp hp'⟩
@@ -15,8 +15,7 @@ theorem remaining_proved (hp : 1 < p) (hp' : p ≠ 2) : Remaining p :=
 theorem shape_all (hp : 1 < p) (hp' : p ≠ 2) : Shape (Λ p) :=
   ⟨peak_all hp hp',fun _ => gap_continuous hp,initial_all hp hp',later_all hp hp',rises_all hp hp'⟩
 
-/-- The full graph result. This proof uses the continuous branch theorem uniformly
-for ALL p>1 with p≠2, without invoking any numerical classification. -/
+/-- The single-leaf formula has an integer cutoff for every real `p > 1` with `p ≠ 2`. -/
 theorem all_exponents : AllExponents :=
   all_of_branch_facts (fun _ hp hp' => ⟨Λ _,reduced_all hp hp',shape_all hp hp'⟩)
 
@@ -75,8 +74,8 @@ theorem exact_threshold (hp : 1 < p) (hp' : p ≠ 2) :
   obtain ⟨N,hN,h⟩ := all_exponents p hp hp'
   exact ⟨N,⟨hN,h⟩,fun _ h' => cutoff_unique h'.2 h h'.1 hN⟩
 
-/-- The continuous thresholds, the exact range of every optimal group, the
-integer cutoff, and strict failure beyond the cutoff, in one theorem. -/
+/-- Ordered transition parameters, optimality intervals, and strict suboptimality of the
+single-leaf branch above the integer cutoff. -/
 theorem sharp_threshold (hp : 1 < p) (hp' : p ≠ 2) :
     ∃ T : ℕ → ℝ, Thresholds (Λ p) T ∧
       (∀ j, 1 ≤ j → T j < T (j+1)) ∧ Tendsto T atTop atTop ∧

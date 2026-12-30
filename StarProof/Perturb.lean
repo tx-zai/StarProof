@@ -6,8 +6,7 @@ open Finset
 
 variable {m : ℕ} {y : Leaves m} {p L : ℝ} {i j : Fin m}
 
-/-- A zero-sum direction using every positive coordinate. No counting of
-other negative roots, and no division by a Hessian entry, is needed. -/
+/-- A zero-sum variation supported on all positive coordinates and two distinct negative levels. -/
 lemma Optimal.perturb (hy : Optimal p y) (hp : 2 < p)
     (hi : y i < 0) (hj : y j < 0) (hne : i ≠ j) (hL : 0 < L)
     (he : ∀ k, slopeTerm p (ratio p y) (y k) = L)

@@ -2,7 +2,7 @@ import StarProof
 
 open StarProof Set
 
--- Display the complete graph convention, formulas, branch and cutoff definitions.
+-- Definitions of the star-graph norm, variation, branch values, and threshold conditions.
 #print StarProof.average
 #print StarProof.centeredNorm
 #print StarProof.variation
@@ -57,7 +57,7 @@ open StarProof Set
 #check StarProof.sharp_norm
 #check StarProof.conjecture_3_1
 
--- Explicit literal formula check in the norm convention of Conjecture 3.1.
+-- Definitional equality with the two explicit norm formulas in Xiang–Zhao Conjecture 3.1.
 example (p : ℝ) (hp : 1 < p) (hp' : p ≠ 2) :
     ∃ N : ℕ, 5 ≤ N ∧ ∀ n : ℕ, 4 ≤ n →
       (IsGreatest ((fun x : ℝ =>
