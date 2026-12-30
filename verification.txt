@@ -1,0 +1,243 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Checking StarProof/Statement.lean  SHA256=2BDCFAB72D1645A732209E4876EAC6CCFE213DAFF436A1B040404B9C58F66EDE
+Checking StarProof/Crossing.lean  SHA256=92AB8B38A310F93D5BC9B7D5F3172A23D3F0622BB5DE49FDF5B928B7D41C8A64
+Checking StarProof/Family.lean  SHA256=47000F4633FFC923ECBA936B222A5ECAEB5B26E277A0A5EBE3513D68806A61D1
+Checking StarProof/General.lean  SHA256=974D00716BBAF3FE849738C5C6E1168FBE035566890CFAFF4BAE85634BFA80E6
+Checking StarProof/Negative.lean  SHA256=97E0E90D35947242A7E184A89A988784D64C9CE17CC7A09590928E3EC12EF3AE
+Checking StarProof/Cubic.lean  SHA256=09492F492A89CFFE42355BB59774E72ADEE252B5FD6250968106092AD98E9A7C
+Checking StarProof/Small.lean  SHA256=DDE59F2856DBDE2BC1D3D6CD8F291BC7627FDBA6FF0A033366FD35AD80B5DC4E
+Checking StarProof/Large.lean  SHA256=F3B153DE5670ED730B55C11248BC67E395F381AD9F8FB1839BE519D091C907EF
+Checking StarProof/Graph.lean  SHA256=024E32C25A6733469A22EE4E414CD5B6C48E8920B41F37AF4F25468129D729E2
+Checking StarProof/Stationary.lean  SHA256=EBEA9A37369C5C65973681C099E3770569A3189CA1423E0E423DDFACA0D62584
+Checking StarProof/Reduction.lean  SHA256=3A7870DB34B0312F5075F48ED58E801AE4D39151FD0172F35E8918CF6BFD4132
+Checking StarProof/Threshold.lean  SHA256=83105635C64AD8B6B2633927F4BE7103B90EBC6D73E907624C0352618089B722
+Checking StarProof/Sharp.lean  SHA256=9F50589B1AB29F91CB9224F851F067F711812BBD9474F7675A3DCEA8378C9252
+Checking StarProof/Branch.lean  SHA256=09A2FDDF54A73DEB02E99A7955951D2F57A0DBE15CE12F03A3E3425239FA376F
+Checking StarProof/Envelope.lean  SHA256=DC90B6CC96FE106C9CD42AC96BD45B43B366ED133DEA0C7CF01C9A039B6E2DDE
+Checking StarProof/Realization.lean  SHA256=1F7D16E3FFE7A8424A211297B50C43E4AE6F657AFBA18C6BB0E8E5A0C9C8374A
+Checking StarProof/Compact.lean  SHA256=D514D1A208A26ED118DA88ACA2E8FC910ABAFA7835E775BA72DB28681DCF15BC
+Checking StarProof/Euler.lean  SHA256=790B75558576CEC2E33EA6BD4F4017A25E54AB3D2DF7E3F6ED3B8DD372C23723
+Checking StarProof/Signs.lean  SHA256=7CA19AD65D10BD7A33DD1469D19676022333145FB07D523D7A42914F04A548C3
+Checking StarProof/Variation.lean  SHA256=51582EF55BCEFC907BEA146EA8C0D55BE17801BF071C6B42FB395F7639EE1BDF
+Checking StarProof/Uniqueness.lean  SHA256=0208712D9985E4B206BE19DF53DBDABBF31517D88E91E83185A4321227F8780B
+Checking StarProof/Ratio.lean  SHA256=58A26D194D1D1503986125550C7C1C1FFF7ACBD80FC15B60F081D2BF3A3E767A
+Checking StarProof/Interval.lean  SHA256=BC94028F0218B98000E6845AE4CE829D0BE708FEFC553254A557789E07FB2F61
+Checking StarProof/TwoValues.lean  SHA256=79108D6BB6C5011BDA78596ED7A7FF5318CCBEEA2CD9FA4779D75A8F9B13C726
+Checking StarProof/Counts.lean  SHA256=DC656549A3996809B2CEE3F6B480985606A8BFD004B7299C268ECF59D0602DE7
+Checking StarProof/Direction.lean  SHA256=C91B08513D20585EF7134B058ADD2958119884219FCFEA2C80C9F88DF8D6E35A
+Checking StarProof/Equal.lean  SHA256=996EA1E0F6109594A5F78DD63F3F049C5176976C77AE99145B3FDD39C2BA6BA4
+Checking StarProof/Group.lean  SHA256=C219E6020D12AAC87D79F0506DFD42B3187AA710CFDF94A45383037283FCD6B1
+Checking StarProof/Remaining.lean  SHA256=8D1922001368BEE1A3857A2458572013F50FB2FF377F77A176007EEF34830E17
+Checking StarProof/Secant.lean  SHA256=D60A629BB5C0D4DCDAD6121E5ED831DBA3BEC04DA8BB0C9A90A3255400BAA9A9
+Checking StarProof/Roots.lean  SHA256=D2CCD708029DF2094128628AC364653544898EC1AD2009444051B307B4D6E338
+Checking StarProof/Curvature.lean  SHA256=0FB93411548E7D561F6EB6666B02CDB6B848FF1192EC9E97ED17A19BBAB5E4F7
+Checking StarProof/Perturb.lean  SHA256=B745EA79D68BA8B357A707E28881EC84C1B2A6A75FDC23537A73C2BDE915CB0A
+Checking StarProof/AllGroups.lean  SHA256=AE04FCA264F75DA33CC67D448790D3C120AFFD69AFF4D592DA6F1113388AB459
+Checking StarProof/Profiles.lean  SHA256=359DED26F3796EF3EA8984E00E58637A9154B06FA45A16DD79F970420733A062
+Checking StarProof/Mode.lean  SHA256=468D17313F243C0105BFB1C8A44C55B74A6EBEA6645E0A7266BD7D6A2F256CCE
+Checking StarProof/Ray.lean  SHA256=F0910D092892A5E2CB1C4382F2727789930B3FBFCF778A8DDEEA368D3B4CF594
+Checking StarProof/Level.lean  SHA256=9781C9AA8260C7B774428577EB17063A9B4E7ED6E51543D40BBAFB54679B341B
+Checking StarProof/OptimalBranch.lean  SHA256=F0095783C98DFC6B4EE2CF841B8991FCDB8B1F8E11E8351B85B262078B64C724
+Checking StarProof/Compare.lean  SHA256=A926EAC06A0C48B805E2484A72E28ED7C2E9AF3BE0C0843314C85A6AAF54473B
+Checking StarProof/Peak.lean  SHA256=1B7E3F3DB74DFDF2E3344EFEA522353C98758DE30EABBAFFD688659688B7C1EB
+Checking StarProof/Initial.lean  SHA256=88191AE88050C84C08769D6C129FCEFD08A20832409D06860EEC2FCA489416BE
+Checking StarProof/Tail.lean  SHA256=9FAEB278EAB6CF64D87CFDB97B23972493AA41FBEAC9E8988297BD3E5C659B48
+Checking StarProof/Later.lean  SHA256=41156160F7BB213767870F1043DF549AB390BDAC82A12D9EDFC4C0E5294908A5
+Checking StarProof/Bend.lean  SHA256=AAB33557A9C45EB385EBDF990FB7D51921C4D6008C29DE4CD418E5829246E520
+Checking StarProof/UniqueBranch.lean  SHA256=51C7EC20164593A22750BB6D5375A6F1500A3E7AC088B638C09A14D846D43BF0
+Checking StarProof/MaxDerivative.lean  SHA256=80B246B3ECA65B39E0F59FCC2660D0745360AF283FCCAE1A73A00E89151EDA0F
+Checking StarProof/ArgLimit.lean  SHA256=BC5714A9C832DAE741C58BF7ED2AA145DDBCFEA29785F06257D8CCC21D7DB471
+Checking StarProof/Partial.lean  SHA256=918A980AAD2AA8068EF315000AFB6E7F0B20048F6516B7F9CBA71E1015830780
+Checking StarProof/EnvelopeDerivative.lean  SHA256=81D61466E9A1CF57820C8892D14D8A607781CB13D928FFF622A826C948BB8F47
+Checking StarProof/Active.lean  SHA256=89FAA608120DE11B8536219E02BC65A9F501C8DBA4B96F6377C9561DB104316B
+Checking StarProof/Positive.lean  SHA256=89AD44BB2F3A622CE2D5E063404A8BDB4D4BE0950214EC0FFA7A76B6C7369E11
+Checking StarProof/Mass.lean  SHA256=184925E6ADD6152DDDA37F8E931069E3D5A8A213349FF463BC53D58817E2CB31
+Checking StarProof/HighSlope.lean  SHA256=65A0DD6BC76402145C3744DEFB808E061EB842F10D78327FA4C48FA837CAAEB0
+Checking StarProof/SmallIntercept.lean  SHA256=625E2946C193FE1D78AC0A04FFBF0749087DDB169C31168573CE89CB849C09EA
+Checking StarProof/LogGain.lean  SHA256=5B8552D30B4170D4AD05BC731385EF55B7D0EA7E920905DDD03E9B7F40354FF4
+Checking StarProof/Denominator.lean  SHA256=820F0650EE705968B09FEB391A8C96D731D92F8BC0CB79D664D053C5550E51E0
+Checking StarProof/Slope.lean  SHA256=9D044C8C977E4DE20901AF57081F04ADA9F216B2268E0B275E3AB6F7E8195E36
+Checking StarProof/Complete.lean  SHA256=14B3F15F3421D46E175525F44B415445C02FDB32EA2BE04B7670F29F0AFD554B
+Checking StarProof/Conjecture.lean  SHA256=33B02EF755F5EDAD7CB3A09B717157FD6C50D47389192707BDE2E4C842F58293
+Checking StarProof.lean  SHA256=56181E3D8A66BB2F81971816838175E7A07A86E8D69188D01C7D1D6C5E2FB53C
+Checking Audit.lean  SHA256=8DC6B476EF02E276B88EA570BF32B95F3AED3BE77264A944D11B6B6F07B51A2C
+def StarProof.average : {m : ℕ} → ℝ → (Fin m → ℝ) → ℝ :=
+fun {m} c y => (c + ∑ i, y i) / (↑m + 1)
+def StarProof.centeredNorm : {m : ℕ} → ℝ → ℝ → Leaves m → ℝ :=
+fun {m} p c y => (|c - average c y| ^ p + ∑ i, |y i - average c y| ^ p) ^ (1 / p)
+def StarProof.variation : {m : ℕ} → ℝ → ℝ → Leaves m → ℝ :=
+fun {m} p c y => ((∑ i, |y i - c| ^ p + ∑ i, |c - y i| ^ p) / 2) ^ (1 / p)
+def StarProof.starRatios : ℝ → ℕ → Set ℝ :=
+fun p n => {r | ∃ c y, 0 < variation p c y ∧ centeredNorm p c y / variation p c y = r}
+def StarProof.starConstant : ℝ → ℕ → ℝ :=
+fun p n => sSup (starRatios p n)
+def StarProof.candidateNorm : ℝ → ℕ → ℝ → ℝ :=
+fun p n x => oneLeaf p (↑n) x ^ (1 / p)
+def StarProof.candidateValues : ℝ → ℕ → Set ℝ :=
+fun p n => candidateNorm p n '' Ioo 0 1
+def StarProof.Valid : ℝ → ℕ → ℝ → Prop :=
+fun p n M =>
+  ∀ (c : ℝ) (y : Fin (n - 1) → ℝ), |c - average c y| ^ p + ∑ i, |y i - average c y| ^ p ≤ M * ∑ i, |y i - c| ^ p
+def StarProof.Best : ℝ → ℕ → ℝ → Prop :=
+fun p n M => IsLeast {z | Valid p n z} M
+def StarProof.oneLeaf : ℝ → ℝ → ℝ → ℝ :=
+fun p n x =>
+  if p < 2 then ((n - 2 + x) ^ p + (n - 2) + x ^ p) / ((n - 2 + 2 * x) ^ p + (n - 2) * (1 - x) ^ p)
+  else ((1 + x) ^ p + (n - 2) ^ (p - 1) * (1 + x ^ p)) / ((1 + (n - 1) * x) ^ p + (n - 2) ^ (p - 1) * (1 - x) ^ p)
+def StarProof.Exact : ℝ → ℕ → Prop :=
+fun p n => ∃ M, Best p n M ∧ IsGreatest (oneLeaf p ↑n '' Ioo 0 1) M
+def StarProof.Cutoff : ℝ → ℕ → Prop :=
+fun p N => ∀ (n : ℕ), 4 ≤ n → (Exact p n ↔ n ≤ N)
+def StarProof.AllExponents : Prop :=
+∀ (p : ℝ), 1 < p → p ≠ 2 → ∃ N, 5 ≤ N ∧ Cutoff p N
+def StarProof.U : ℝ → ℕ → ℝ → ℝ :=
+fun p k n => if p < 2 then ↑k else n - 1 - ↑k
+def StarProof.V : ℝ → ℕ → ℝ → ℝ :=
+fun p k n => if p < 2 then n - 1 - ↑k else ↑k
+def StarProof.branch : ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun p u v x => top p u v x / bot p u v x
+def StarProof.top : ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun p u v x => (v + x) ^ p + u ^ (p - 1) * (v + x ^ p)
+def StarProof.bot : ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun p u v x => (v + (u + 1) * x) ^ p + v * u ^ (p - 1) * (1 - x) ^ p
+def StarProof.value : ℝ → ℕ → ℝ → ℝ → ℝ :=
+fun p k n => branch p (U p k n) (V p k n)
+def StarProof.Λ : ℝ → Family :=
+fun p k n => sSup (value p k n '' Icc 0 1)
+def StarProof.Feasible : ℝ → ℕ → Prop :=
+fun n k => 1 ≤ k ∧ start k < n
+structure StarProof.Thresholds (L : Family) (T : ℕ → ℝ) : Prop
+number of parameters: 2
+fields:
+  StarProof.Thresholds.first : T 1 = 4
+  StarProof.Thresholds.cross : ∀ (j : ℕ), 2 ≤ j → Crossing (gap L j) (start j) (T j)
+constructor:
+  StarProof.Thresholds.mk {L : Family} {T : ℕ → ℝ} (first : T 1 = 4)
+    (cross : ∀ (j : ℕ), 2 ≤ j → Crossing (gap L j) (start j) (T j)) : Thresholds L T
+structure StarProof.Crossing (f : ℝ → ℝ) (a t : ℝ) : Prop
+number of parameters: 3
+fields:
+  StarProof.Crossing.inside : a < t
+  StarProof.Crossing.zero : f t = 0
+  StarProof.Crossing.before : ∀ (x : ℝ), a ≤ x → x < t → f x < 0
+  StarProof.Crossing.after : ∀ (x : ℝ), t < x → 0 < f x
+constructor:
+  StarProof.Crossing.mk {f : ℝ → ℝ} {a t : ℝ} (inside : a < t) (zero : f t = 0)
+    (before : ∀ (x : ℝ), a ≤ x → x < t → f x < 0) (after : ∀ (x : ℝ), t < x → 0 < f x) : Crossing f a t
+structure StarProof.Remaining (p : ℝ) : Prop
+number of parameters: 1
+fields:
+  StarProof.Remaining.splitAbove : 3 < p →
+      ∀ (m : ℕ), 3 ≤ m → ∀ (y : Leaves m), Optimal p y → ∃ u v Z b, Split p y u v Z b
+  StarProof.Remaining.peak : ∀ (n : ℝ) (i j k : ℕ),
+      1 ≤ i → i < j → j < k → start k < n → min (Λ p i n) (Λ p k n) < Λ p j n
+  StarProof.Remaining.initial : ∀ (j : ℕ), 2 ≤ j → gap (Λ p) j (start j) < 0
+  StarProof.Remaining.later : ∀ (j : ℕ), 2 ≤ j → ∃ x, start j < x ∧ 0 < gap (Λ p) j x
+  StarProof.Remaining.rises : ∀ (j : ℕ), 2 ≤ j → RisesAtZeros (gap (Λ p) j) (start j)
+constructor:
+  StarProof.Remaining.mk {p : ℝ}
+    (splitAbove : 3 < p → ∀ (m : ℕ), 3 ≤ m → ∀ (y : Leaves m), Optimal p y → ∃ u v Z b, Split p y u v Z b)
+    (peak : ∀ (n : ℝ) (i j k : ℕ), 1 ≤ i → i < j → j < k → start k < n → min (Λ p i n) (Λ p k n) < Λ p j n)
+    (initial : ∀ (j : ℕ), 2 ≤ j → gap (Λ p) j (start j) < 0)
+    (later : ∀ (j : ℕ), 2 ≤ j → ∃ x, start j < x ∧ 0 < gap (Λ p) j x)
+    (rises : ∀ (j : ℕ), 2 ≤ j → RisesAtZeros (gap (Λ p) j) (start j)) : Remaining p
+StarProof.Cubic.star_three : Cutoff 3 19
+StarProof.Cubic.sharp_three (n : ℕ) (hn : 4 ≤ n) :
+  ∃ M S, Best 3 n M ∧ IsGreatest (oneLeaf 3 ↑n '' Ioo 0 1) S ∧ (n ≤ 19 → S = M) ∧ (20 ≤ n → S < M)
+StarProof.best_exists {p : ℝ} {n : ℕ} (hp : 1 < p) (hp' : p ≠ 2) (hn : 4 ≤ n) : ∃ M, Best p n M ∧ 1 < M ∧ Λ p 1 ↑n ≤ M
+StarProof.Optimal.second {p : ℝ} {m : ℕ} {y : Leaves m} (hy : Optimal p y) (hp : 1 < p) (hp' : p ≠ 2) (w : Leaves m)
+  (hw : ∑ i, w i = 0) : 0 ≤ ∑ i, delta p (ratio p y) (y i) * w i ^ 2
+StarProof.roots_bound {q b c l R : ℝ} (hq : 1 < q) (hb : 0 < b) (hbc : b < c) (hc : 1 < c)
+  (h1 : l = (1 + b) ^ q - R * b ^ q) (h2 : l = (1 + c) ^ q - R * c ^ q) :
+  (b + c) * (1 + b) ^ (q - 1) * (1 + c) ^ (q - 1) < l * (c * (1 + c) ^ (q - 1) + b * (1 + b) ^ (q - 1))
+StarProof.Optimal.no_negative_pair_high {m : ℕ} {y : Leaves m} {p : ℝ} {i j : Fin m} (hy : Optimal p y) (hp : 2 < p)
+  (hi : y i < 0) (hij : y j < y i) : False
+StarProof.Optimal.two_values_all {p : ℝ} {m : ℕ} {y : Leaves m} (hy : Optimal p y) (hp : 1 < p) (hp' : p ≠ 2) :
+  ∃ a b, 1 < a ∧ 0 < b ∧ (∃ i, y i = a) ∧ (∃ j, y j = -b) ∧ ∀ (k : Fin m), y k = a ∨ y k = -b
+StarProof.reduced_all {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) : Reduced p (Λ p)
+StarProof.small_star_all {p : ℝ} {n : ℕ} (hp : 1 < p) (hp' : p ≠ 2) (hn : 4 ≤ n) (hn' : n ≤ 5) : Exact p n
+StarProof.unique_parameter {p : ℝ} {j : ℕ} (hp : 1 < p) (hp' : p ≠ 2) {r : ℝ} (h : Feasible r j) :
+  ∃! x, x ∈ Ioo 0 1 ∧ value p j r x = Λ p j r
+StarProof.peak_all {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) (n : ℝ) (i j k : ℕ) (hi : 1 ≤ i) (hij : i < j) (hjk : j < k)
+  (hn : start k < n) : min (Λ p i n) (Λ p k n) < Λ p j n
+StarProof.initial_all {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) (j : ℕ) (hj : 2 ≤ j) : gap (Λ p) j (start j) < 0
+StarProof.later_all {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) (j : ℕ) (hj : 2 ≤ j) : ∃ n, start j < n ∧ 0 < gap (Λ p) j n
+StarProof.gap_continuous {p : ℝ} {k : ℕ} (hp : 1 < p) (hk : 2 ≤ k) : ContinuousOn (gap (Λ p) k) (Ici (start k))
+StarProof.envelope_deriv {p n w z : ℝ} {k : ℕ} (hp : 1 < p) (hp' : p ≠ 2) (hf : Feasible n k)
+  (h : TopPair p (Λ p k n) (n - 1) (U p k n) (V p k n) z w) : HasDerivAt (Λ p k) (partialW p k n w) n
+StarProof.negative_slope {p q b r m L₁ L₂ B₁ B₂ D₁ D₂ : ℝ} (hq : 0 < q) (hq1 : q < 1) (hp : p = 1 + q) (hb : 0 < b)
+  (hm : 4 ≤ m) (hr : 1 < r) (hL : 0 < L₂) (hL' : L₂ < L₁) (hd1 : 0 < D₁) (hd2 : 0 < D₂) (hB : B₂ < 0)
+  (hJ : -B₂ * m < 1 - p * L₂) (hsmall : 1 - p * L₁ ≤ q * (1 - q) * b * L₁)
+  (hint : q * (1 - q) * L₂ * Real.log r ≤ L₁ - L₂) (hint' : p * (1 + b) * (L₁ - L₂) ≤ B₂ - B₁) (hpow : D₁ / D₂ ≤ r ^ p)
+  (hmax : D₁ / D₂ ≤ 9 / 2) : B₁ / D₁ < B₂ / D₂
+StarProof.TopPair.slope_high {p l m u v z w a b Z W : ℝ} (h : TopPair p l m u v z w) (g : TopPair p l m a b Z W)
+  (ht : 2 < p) (hab : v < b) : sideA p l 1 z / capacity p u v z w < sideA p l 1 Z / capacity p a b Z W
+StarProof.TopPair.slope_low {p l m u v z w a b Z W : ℝ} (h : TopPair p l m u v z w) (g : TopPair p l m a b Z W)
+  (ht : p < 2) (hu : u = a - 1) (hj : a = 2 ∨ 3 ≤ a) (hm : 2 * a ≤ m) :
+  sideA p l (-1) w / capacity p u v z w < sideA p l (-1) W / capacity p a b Z W
+StarProof.rises_all {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) (j : ℕ) (hj : 2 ≤ j) : RisesAtZeros (gap (Λ p) j) (start j)
+StarProof.remaining_proved {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) : Remaining p
+StarProof.unique_crossing_all {p : ℝ} {j : ℕ} (hp : 1 < p) (hp' : p ≠ 2) (hj : 2 ≤ j) :
+  ∃! t, start j < t ∧ Λ p (j - 1) t = Λ p j t
+StarProof.sharp_threshold {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) :
+  ∃ T,
+    Thresholds (Λ p) T ∧
+      (∀ (j : ℕ), 1 ≤ j → T j < T (j + 1)) ∧
+        Filter.Tendsto T Filter.atTop Filter.atTop ∧
+          (∀ (n : ℕ), 4 ≤ n → ∀ (j : ℕ), 1 ≤ j → (Feasible (↑n) j ∧ Best p n (Λ p j ↑n) ↔ T j ≤ ↑n ∧ ↑n ≤ T (j + 1))) ∧
+            5 < T 2 ∧
+              Cutoff p ⌊T 2⌋₊ ∧
+                ∀ (n : ℕ),
+                  4 ≤ n →
+                    ∃ M S,
+                      Best p n M ∧ IsGreatest (oneLeaf p ↑n '' Ioo 0 1) S ∧ (n ≤ ⌊T 2⌋₊ → S = M) ∧ (⌊T 2⌋₊ < n → S < M)
+StarProof.exact_threshold {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) : ∃! N, 5 ≤ N ∧ ∀ (n : ℕ), 4 ≤ n → (Exact p n ↔ n ≤ N)
+StarProof.all_exponents : AllExponents
+StarProof.via_original_obligations : AllExponents
+StarProof.graph_norm_max {n : ℕ} {p M : ℝ} (hp : 1 < p) (hp' : p ≠ 2) (hn : 4 ≤ n) (h : Best p n M) :
+  IsGreatest (starRatios p n) (M ^ (1 / p))
+StarProof.sharp_norm {p : ℝ} (hp : 1 < p) (hp' : p ≠ 2) :
+  ∃! t,
+    5 < t ∧
+      Λ p 1 t = Λ p 2 t ∧
+        ∀ (n : ℕ),
+          4 ≤ n →
+            IsGreatest (starRatios p n) (starConstant p n) ∧
+              ∃ S,
+                IsGreatest (candidateValues p n) S ∧
+                  (S = starConstant p n ↔ n ≤ ⌊t⌋₊) ∧ (⌊t⌋₊ < n → S < starConstant p n)
+StarProof.conjecture_3_1 (p : ℝ) (hp : 1 < p) (hp' : p ≠ 2) :
+  ∃ N, 5 ≤ N ∧ ∀ (n : ℕ), 4 ≤ n → (IsGreatest (candidateNorm p n '' Ioo 0 1) (starConstant p n) ↔ n ≤ N)
+'StarProof.Cubic.star_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.Cubic.sharp_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.best_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.Optimal.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.roots_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.Optimal.no_negative_pair_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.Optimal.two_values_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.reduced_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.small_star_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.unique_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.peak_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.initial_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.later_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.gap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.envelope_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.negative_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.TopPair.slope_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.TopPair.slope_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.rises_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.remaining_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.unique_crossing_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.sharp_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.all_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.via_original_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.graph_norm_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.sharp_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarProof.conjecture_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 62 source files compiled from scratch. 28 axiom reports checked.
+Checking Replay.lean  SHA256=DDADFFF1307D033C59F9C50E352B8048A38AF61DC7D9B70EA652F971B554DF9F
+Excluded compiler-generated helpers: 44. Modules: 61. Declarations: 697. Theorem declarations including generated helpers: 522.
+PASS. Kernel replay checked all safe logical declarations in StarProof. No local axioms or placeholders.

@@ -1,0 +1,11 @@
+/.lake/
+/.lean-tools/
+*.olean
+*.ilean
+*.olean.*
+*.trace
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
